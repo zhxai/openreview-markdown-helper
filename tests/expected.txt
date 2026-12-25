@@ -1,0 +1,262 @@
+=====CASE plain-text
+Just plain text with **bold** and a [link](https://example.org).\
+Nothing mathematical here.
+=====END
+=====CASE subscripts-intraword
+Values $x\_i$ and $y\_j$ are close to each other.
+=====END
+=====CASE subscripts-braces
+We have $\mathbf{x}\_{i}$ and $\mathbf{y}\_{j}$ in Eq. (2), with $\theta\_{t}$ too.
+=====END
+=====CASE escaped-percent
+Accuracy reaches $98.2\\%$ versus $96.1\\%$ on all datasets.
+=====END
+=====CASE aligned-line-breaks
+The identity is\
+$$\begin{aligned}
+a &= b + c \\\\
+d &= e
+\end{aligned}$$\
+and it holds in general.
+=====END
+=====CASE comparison-operators
+Note that $a\<b$ while $c\>d$, and $p \< 0.05$ for all pairs.
+=====END
+=====CASE star-tilde-sim
+Here $a\*b$ is a product, $c\~d$ a non-breaking space and $e \sim f$ a similarity.
+=====END
+=====CASE paren-delimiters
+Thus \\(E = mc^2\\) and \\(a + b = c\\) hold.
+=====END
+=====CASE bracket-delimiters
+Thus \\[ \frac{n(n+1)}{2} \\] holds.
+=====END
+=====CASE bare-environment
+A bare environment is typeset as display math:\
+\begin{align}
+x &= 1 \\\\
+y &= 2\_k
+\end{align}\
+After it.
+=====END
+=====CASE bare-environment-blank-line
+\begin{aligned}
+a &= 1 \\\\
+b &= 2
+\end{aligned}
+=====END
+=====CASE display-blank-line
+$$
+F = m a
+G = m g
+$$
+=====END
+=====CASE display-trailing-space-backslash
+$$
+a = b
+c = d\\
+e = f
+$$
+=====END
+=====CASE display-line-start-hazards
+$$
+\# not a heading
+\- not a list
+1\. not a list
+12\. still not a list
+   \+ indented bullet
+\> not a quote
+\<p\>not html\</p\>
+$$
+=====END
+=====CASE inline-link-inside-math
+We get $f\[x](y)$ and $g\[1](2)$ as well as $a\_{[i,j]}$ and $x^{[1]}$.
+=====END
+=====CASE reference-link-defined
+[1]: https://example.org/paper
+
+See [1] and the term $x^{\[1]}$ defined there.
+=====END
+=====CASE code-span-with-formula
+Use `$x_i$` verbatim, while $y\_j$ is typeset.
+=====END
+=====CASE fenced-code
+```
+$x_i$ and \alpha^2
+```
+Then $z\_k$ follows.
+=====END
+=====CASE indented-code
+Text first.
+
+    $x_i$ + \alpha
+
+More text with $y\_j$.
+=====END
+=====CASE list-item-continuation
+1. First point with $a\_i$.
+
+    Second paragraph of the same item with $b\_j$.
+
+2. Second point.
+=====END
+=====CASE hard-breaks-paragraph
+First line of text\
+second line of text
+
+New paragraph\
+and its continuation
+=====END
+=====CASE no-break-around-blocks
+# Title
+Some intro text
+- item one
+- item two
+
+> quoted line\
+> another quoted line
+
+| col | col |
+|-----|-----|
+| 1   | 2   |
+
+Final text
+=====END
+=====CASE br-tags
+Line one\
+line two\
+line three
+=====END
+=====CASE br-trailing
+Text that ends with a break
+=====END
+=====CASE escaped-dollar-in-text
+The setup costs \\$5 per run and yields $x\_i$ samples.
+=====END
+=====CASE tilde-in-text
+See Fig.\~2 and p.\~5, where $n \sim 10$.
+=====END
+=====CASE tilde-single
+See Fig.~2 for the only tilde.
+=====END
+=====CASE unclosed-dollar
+The formula $x + y never ends here.
+=====END
+=====CASE currency-amounts
+It costs $5 and $10 in total.
+=====END
+=====CASE raw-html
+We use <b>bold</b> text, \
+ a break and <div>blocks</div>.
+=====END
+=====CASE external-image
+Here is the figure ![logo](https://example.org/logo.png) we mean.
+=====END
+=====CASE angle-autolink
+See <https://example.org> and <me@example.org> for details.
+=====END
+=====CASE crlf-input
+First line $a\_i$\
+second line $b\_j$
+=====END
+=====CASE trailing-newline
+Text with $x\_i$ at the end
+
+=====END
+=====CASE option-escape-off
+Values $x_{i}$ and $a~b$ stay as written.
+=====END
+=====CASE option-breaks-off
+First line
+second line with $x\_i$
+=====END
+=====CASE chinese-text
+我们的方法在 $x\_{i}$ 上达到了 98.2\% 的准确率，\
+显著优于基线 $y\_{j}$（p < 0.05）。
+=====END
+=====CASE emoji-and-astral
+Great 🙂 results for $a\_i$ and 𝐗 matrices.
+=====END
+=====CASE refs-in-text
+As shown in \ref{eq:loss} and \eqref{eq:acc}, the loss decreases.
+=====END
+=====CASE display-unclosed
+Started $$ x = y and never closed
+=====END
+=====CASE nested-frac-sqrt
+$$
+\frac{1}{2} + \sqrt{x^2 + y^2} \le \max\_{i} |v\_i|
+$$
+=====END
+=====CASE math-ending-lines
+The value $x$\
+then the next line
+
+Ends with display $$y = 1$$\
+more text
+=====END
+=====CASE display-between-text
+Intro text\
+$$
+a = b
+$$\
+Outro text
+=====END
+=====CASE backtick-quotes-in-math
+He said $\`\`x''$ and she wrote ``code $y_i$ here``.
+=====END
+=====CASE entity-in-math
+Compare $a & b$ with $c \&amp; d$ and $e \&x; f$.
+=====END
+=====CASE hash-and-numbers-in-math
+$$
+#1 is rank one
+1.5 is a number
+#tag is not a heading
+$$
+=====END
+=====CASE list-multiline-items
+- item one\
+  continued with $x\_i$
+- item two
+=====END
+=====CASE tab-after-marker
+Intro
+-	item with $x\_i$
+=====END
+=====CASE realistic-rebuttal
+We thank all reviewers for their constructive comments.
+
+**Response to Reviewer #1 (overall merit: 6)**
+
+Our method reaches $\text{Acc}\_{ours} = 98.2\\%$ on all three datasets, compared to $\text{Acc}\_{base} = 96.1\\%$. The gain is consistent when $p \< 0.05$, and $a \* b$ is computed elementwise.
+
+The full decomposition is:
+
+$$
+\begin{aligned}
+F\_1 &= \frac{2 \cdot P \cdot R}{P + R} \\\\
+\Delta &= 2.1\\% \\\\
+\mathcal{L} &= \sum\_{i=1}^{N} \ell\_i
+\end{aligned}
+$$
+
+The same holds for inline delimiters \\(E = mc^2\\) and \\[ \frac{n(n+1)}{2} \\].
+
+A bare environment is typeset too:
+
+\begin{align}
+x &= 1 \\\\
+y &= 2
+\end{align}
+
+**Response to Reviewer #2**
+
+We added the baseline in Table 3.\
+The numbers improve by 1.2 points.
+
+See Fig.\~2 and p.\~5 for details; the setup costs about \\$5 per run.\
+Inline code like `x_i = y_j` is shown verbatim and is not typeset.
+
+![logo](https://example.org/logo.png)
+=====END

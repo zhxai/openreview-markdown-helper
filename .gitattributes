@@ -1,0 +1,13 @@
+# Text files are stored and checked out with LF endings, whatever the
+# user's core.autocrlf says.
+#
+# Racket keeps the CR of a CRLF file inside here-strings (#<<...), which
+# test.rkt and sample.rkt use for their texts. With CRLF check-outs some
+# tests would fail and the demo text would contain CR characters.
+* text=auto eol=lf
+
+# binary files are never converted
+*.png binary
+*.exe binary
+*.dll binary
+*.ttf binary

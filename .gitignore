@@ -1,0 +1,17 @@
+# .gitignore
+
+# byte-code caches written by racket and raco
+compiled/
+*.zo
+*.dep
+
+# the language chosen in the "Language" menu (written next to the program)
+language.txt
+
+# stand-alone programs built from the sources (see README.rst)
+/build/
+/dist/
+*.exe
+
+# editor backups
+*~
